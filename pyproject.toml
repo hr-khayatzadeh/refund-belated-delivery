@@ -1,5 +1,5 @@
 [project]
-name = "sudo-code"
+name = "refund-belated-delivery"
 version = "0.1.0"
 description = "A simple late-delivery refund checker."
 requires-python = ">=3.10"

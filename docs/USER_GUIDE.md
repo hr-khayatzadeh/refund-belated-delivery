@@ -14,7 +14,7 @@ money should be refunded. It does not send money or change any order.
 
 ## How do I use it?
 
-Open a terminal in the `sudo-code` folder and run:
+Open a terminal in the project folder and run:
 
 ```bash
 python refund_delivery.py sample_orders.json
